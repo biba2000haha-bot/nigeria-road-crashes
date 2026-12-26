@@ -1,0 +1,6 @@
+# Python packages and temporary files stay on this computer
+.venv/
+__pycache__/
+
+# Never publish secrets
+.streamlit/secrets.toml
