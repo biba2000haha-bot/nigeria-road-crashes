@@ -3,7 +3,7 @@
 A one-page dashboard by **Habibat Abdulkareem** for the DeepTech_Ready / 3MTT
 "Festivity With Data" challenge (Data Analysis and Visualization).
 
-**Live app:** [link goes here after publishing]
+**Live app:** https://nigeria-road-crashes-5x3g7xxxftzab7ohpn7dfy.streamlit.app/
 
 ## The question
 
